@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79f6b015d641ce243b2eb639eeb9a45f, type: 3}
+  m_Name: Level 6
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  LevelID: 1-6
+  IsUnlockedByDefault: 1
+  Scene:
+    m_SceneAsset: {fileID: 102900000, guid: 01796649ec6d05849b1b4a1978710ab7, type: 3}
+    m_SceneName: Level 6
+  LevelName: The sixth level
+  BranchExits:
+  - TargetLevelID: S3
+    Offset: {x: 0, y: -50}
+    Dir: 1

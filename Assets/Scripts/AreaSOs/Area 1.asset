@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eb4cc8d37b75014d9fc5ba5de996039, type: 3}
+  m_Name: Area 1
+  m_EditorClassIdentifier: Assembly-CSharp::AreaData
+  AreaName: THE BEGINNING
+  Levels:
+  - {fileID: 11400000, guid: bf47905512b72264d9e00888fc7365fb, type: 2}
+  - {fileID: 11400000, guid: 8bed4744c012c9c478cad181f1c8a5a9, type: 2}
+  - {fileID: 11400000, guid: bbab170b48fd5134bbb44bb7c3aacf3e, type: 2}
+  - {fileID: 11400000, guid: 48a753e9929e7074791eeee86039f26b, type: 2}
+  - {fileID: 11400000, guid: 85f6e8f5b8ae81a44b95bca2334712c5, type: 2}
+  - {fileID: 11400000, guid: b4b59e811655db2408e3c52d69355c5f, type: 2}
+  - {fileID: 11400000, guid: 9218414b6cd41e343b818a2a72f3ee3e, type: 2}
+  - {fileID: 11400000, guid: 56a8acfc817b80246ad55481e1987920, type: 2}
+  - {fileID: 11400000, guid: fcbd40517b8e0b74a83f8b6b1a6e41a2, type: 2}
